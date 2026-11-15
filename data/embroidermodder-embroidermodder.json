@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-11-08T04:52:02.155Z",
+  "fetchedAt": "2026-11-15T05:14:27.320Z",
   "sourceUrl": "https://github.com/Embroidermodder/Embroidermodder",
   "metadata": {
     "name": "Embroidermodder",
     "owner": "Embroidermodder",
     "description": "Free machine embroidery software supporting a variety of formats.",
-    "stars": 640,
+    "stars": 641,
     "language": "C",
     "lastUpdated": "2026-10-07T02:09:23Z",
     "license": {
