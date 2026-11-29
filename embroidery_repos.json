@@ -1,12 +1,12 @@
 [
   {
-    "fetchedAt": "2026-11-22T05:30:11.576Z",
+    "fetchedAt": "2026-11-29T05:59:52.028Z",
     "sourceUrl": "https://github.com/inkstitch/inkstitch",
     "metadata": {
       "name": "inkstitch",
       "owner": "inkstitch",
       "description": "Ink/Stitch: an Inkscape extension for machine embroidery design",
-      "stars": 1402,
+      "stars": 1413,
       "language": "Python",
       "lastUpdated": "2026-11-13T10:35:41Z",
       "license": {
@@ -15,8 +15,8 @@
         "url": "https://api.github.com/licenses/gpl-3.0"
       },
       "defaultBranch": "main",
-      "forks": 261,
-      "openIssues": 256,
+      "forks": 262,
+      "openIssues": 257,
       "homepage": "https://inkstitch.org"
     },
     "readme": {
@@ -5699,13 +5699,13 @@
     ]
   },
   {
-    "fetchedAt": "2026-11-22T05:30:12.443Z",
+    "fetchedAt": "2026-11-29T05:59:52.783Z",
     "sourceUrl": "https://github.com/Embroidermodder/Embroidermodder",
     "metadata": {
       "name": "Embroidermodder",
       "owner": "Embroidermodder",
       "description": "Free machine embroidery software supporting a variety of formats.",
-      "stars": 642,
+      "stars": 644,
       "language": "C",
       "lastUpdated": "2026-10-07T02:09:23Z",
       "license": {
@@ -8476,13 +8476,13 @@
     ]
   },
   {
-    "fetchedAt": "2026-11-22T05:30:13.435Z",
+    "fetchedAt": "2026-11-29T05:59:53.537Z",
     "sourceUrl": "https://github.com/CreativeInquiry/PEmbroider",
     "metadata": {
       "name": "PEmbroider",
       "owner": "CreativeInquiry",
       "description": "Embroidery Library for Processing",
-      "stars": 620,
+      "stars": 623,
       "language": "Java",
       "lastUpdated": "2025-06-13T05:05:44Z",
       "license": {
@@ -10119,13 +10119,13 @@
     ]
   },
   {
-    "fetchedAt": "2026-11-22T05:30:14.291Z",
+    "fetchedAt": "2026-11-29T05:59:54.218Z",
     "sourceUrl": "https://github.com/F33RNI/OpenEmbroidery",
     "metadata": {
       "name": "OpenEmbroidery",
       "owner": "F33RNI",
       "description": "Open source embroidery machine project",
-      "stars": 128,
+      "stars": 130,
       "language": "C++",
       "lastUpdated": "2022-08-14T11:26:49Z",
       "license": {
