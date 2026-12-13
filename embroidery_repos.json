@@ -1,22 +1,22 @@
 [
   {
-    "fetchedAt": "2026-12-06T06:12:25.308Z",
+    "fetchedAt": "2026-12-13T12:00:06.965Z",
     "sourceUrl": "https://github.com/inkstitch/inkstitch",
     "metadata": {
       "name": "inkstitch",
       "owner": "inkstitch",
       "description": "Ink/Stitch: an Inkscape extension for machine embroidery design",
-      "stars": 1422,
+      "stars": 1428,
       "language": "Python",
-      "lastUpdated": "2026-12-05T06:36:07Z",
+      "lastUpdated": "2026-12-06T09:05:41Z",
       "license": {
         "name": "GNU General Public License v3.0",
         "spdxId": "GPL-3.0",
         "url": "https://api.github.com/licenses/gpl-3.0"
       },
       "defaultBranch": "main",
-      "forks": 263,
-      "openIssues": 262,
+      "forks": 266,
+      "openIssues": 265,
       "homepage": "https://inkstitch.org"
     },
     "readme": {
@@ -5699,7 +5699,7 @@
     ]
   },
   {
-    "fetchedAt": "2026-12-06T06:12:26.061Z",
+    "fetchedAt": "2026-12-13T12:00:07.777Z",
     "sourceUrl": "https://github.com/Embroidermodder/Embroidermodder",
     "metadata": {
       "name": "Embroidermodder",
@@ -8476,13 +8476,13 @@
     ]
   },
   {
-    "fetchedAt": "2026-12-06T06:12:27.020Z",
+    "fetchedAt": "2026-12-13T12:00:08.843Z",
     "sourceUrl": "https://github.com/CreativeInquiry/PEmbroider",
     "metadata": {
       "name": "PEmbroider",
       "owner": "CreativeInquiry",
       "description": "Embroidery Library for Processing",
-      "stars": 625,
+      "stars": 626,
       "language": "Java",
       "lastUpdated": "2025-06-13T05:05:44Z",
       "license": {
@@ -10119,13 +10119,13 @@
     ]
   },
   {
-    "fetchedAt": "2026-12-06T06:12:27.697Z",
+    "fetchedAt": "2026-12-13T12:00:09.715Z",
     "sourceUrl": "https://github.com/F33RNI/OpenEmbroidery",
     "metadata": {
       "name": "OpenEmbroidery",
       "owner": "F33RNI",
       "description": "Open source embroidery machine project",
-      "stars": 131,
+      "stars": 134,
       "language": "C++",
       "lastUpdated": "2022-08-14T11:26:49Z",
       "license": {

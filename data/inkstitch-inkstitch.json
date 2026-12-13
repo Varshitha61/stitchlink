@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-06T06:12:25.308Z",
+  "fetchedAt": "2026-12-13T12:00:06.965Z",
   "sourceUrl": "https://github.com/inkstitch/inkstitch",
   "metadata": {
     "name": "inkstitch",
     "owner": "inkstitch",
     "description": "Ink/Stitch: an Inkscape extension for machine embroidery design",
-    "stars": 1422,
+    "stars": 1428,
     "language": "Python",
-    "lastUpdated": "2026-12-05T06:36:07Z",
+    "lastUpdated": "2026-12-06T09:05:41Z",
     "license": {
       "name": "GNU General Public License v3.0",
       "spdxId": "GPL-3.0",
       "url": "https://api.github.com/licenses/gpl-3.0"
     },
     "defaultBranch": "main",
-    "forks": 263,
-    "openIssues": 262,
+    "forks": 266,
+    "openIssues": 265,
     "homepage": "https://inkstitch.org"
   },
   "readme": {
